@@ -782,8 +782,10 @@ aws-cdk@2.173.4:
   optionalDependencies:
     fsevents "2.3.2"
 
-"awscdk-appsync-decorators@file:.yalc/awscdk-appsync-decorators":
-  version "0.0.0"
+awscdk-appsync-decorators@0.0.3:
+  version "0.0.3"
+  resolved "https://registry.yarnpkg.com/awscdk-appsync-decorators/-/awscdk-appsync-decorators-0.0.3.tgz#f4dd15a730f347e1f51132d76f40cb3f21148ddd"
+  integrity sha512-gPdqcixOK7ZfVOH7bPpNZUFLo4zING5nXvxOxW1SUv5YWY85yEAW9rTJzFETt67fH3zCfkzg9+Eb1yHc8quL8A==
   dependencies:
     reflect-metadata "0.2.2"
 
